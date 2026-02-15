@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-ch">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="title" content="Buddyyy">
+    <meta name="" content="">
+    <link rel="stylesheet" href="program.css">
+    <title>Buddyyy🤗🤗</title>
+    
+    <style>
+        body {
+            background: linear-gradient(to right, #0f0c29, #302b63, #24243e);
+            color: white;
+        }
+
+        .cube {
+            width: 300px;
+            height: 300px;
+        }
+
+        .next-page-btn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: #ff4081;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+            font-size: 16px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    
+    <audio id="bg-music" controls autoplay loop >
+        <source src="Ilahi Yeh Jawaani Hai Deewani 320 Kbps.mp3" type="audio/mp3">
+        Your browser does not support the audio tag.
+    </audio>
+
+    <script>
+        function goToNextPage() {
+            window.location.href = "3.html";
+        }
+    </script>
+
+    <div class="title">
+        
+    </div>
+
+    <div class="cube">
+        <div class="outer-cube">
+            <div class="outer-top">
+                <img src="g.png" />
+            </div>
+            <div class="outer-bottom">
+                <img src="f.png" />
+            </div>
+            <div class="outer-front">
+                <img src="d.png" />
+            </div>
+            <div class="outer-back">
+                <img src="g.png" />
+            </div>
+            <div class="outer-left">
+                <img src="f.png" />
+            </div>
+            <div class="outer-right">
+                <img src="d.png" />
+            </div>
+        </div>
+        <div class="inner-cube">
+            <div class="inner-top">
+                <img src="g.png" />
+            </div>
+            <div class="inner-bottom">
+                <img src="f.png" />
+            </div>
+            <div class="inner-front">
+                <img src="d.png" />
+            </div>
+            <div class="inner-back">
+                <img src="g.png" />
+            </div>
+            <div class="inner-left">
+                <img src="f.png" />
+            </div>
+            <div class="inner-right">
+                <img src="d.png" />
+            </div>
+        </div>
+    </div>
+
+    <button class="next-page-btn" onclick="goToNextPage()">Next Page</button>
+
+    <div id="copy">
+        <p class="text-center text-white text-sm">Keep the cursor on the cube...<a href=""></a></p>
+    </div>
+</body>
+
+</html>
